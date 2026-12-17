@@ -168,7 +168,7 @@ flowchart LR
 | Project | Highlights | Stack |
 |---|---|---|
 | 🤖 **[AI-Engineer](https://github.com/Deepak9551/AI-Engineer)** | RAG helpdesk with PDF ingestion, LLM tool calling for tickets, MCP server and client, JDBC chat memory, token-usage advisor, streaming APIs | Spring AI, Qdrant, JPA, Docker, OpenRouter, AWS Bedrock |
-| 🏠 **StayNest** | Airbnb-like platform: JWT + RBAC, reservations, Stripe payments with webhook verification, global exception handling, Swagger | Spring Boot, Spring Security, MySQL, Stripe |
+| 🏠 **[StayNest](https://github.com/Deepak9551/stay_nest_backend)** | Airbnb-like platform: JWT + RBAC, reservations, Stripe payments with webhook verification, global exception handling, Swagger | Spring Boot, Spring Security, MySQL, Stripe |
 | 🚖 **BookMyCab** | Ride-booking backend: layered architecture, DTOs, JWT cookie auth, Adapter pattern, enum-driven lifecycle | Spring Boot, Microservices, JWT |
 | 📝 **Journal REST API** | Secure notes API: Admin/User roles, Redis caching, email notifications, OpenAPI 3.1 docs | Spring Boot, JPA, Redis, Swagger |
 
